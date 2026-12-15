@@ -6,7 +6,7 @@
 // Space Complexity: O(1)
 // Key Learning: Check every possible starting position in the haystack
 // and compare characters one by one with the needle until a match is found.
-
+#include <iostream>
 #include <string>
 using namespace std;
 
